@@ -1,3 +1,5 @@
+
+
 This is a common utility that can help you to run any ffmpeg commands. It contains a RTSP helper that can recorder a video from RTSP stream.
 
 ## Nuget
@@ -20,7 +22,7 @@ ScreenshotAsync|Screenshot
 WatermarkAsync|Watermark a video
 ConvertToAsync|Convert video format
 ExtractVideoAsync|Extract a segment from a video
-ReplaceBackgroundAsync|Replace the background of input file and overlay it on top of a static background
+ReplaceBackgroundAsync|Replace the background of input file and overlay it on top of a static background color or a background file
 
 ## RtspHelper
 RtspHelper is a useful utility based on FFmpegHelper to work with RTSP stream. It provides 3 functions.
